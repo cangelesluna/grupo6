@@ -3,7 +3,7 @@
     {
       "imagenfoto": "img/fotovalores.jpg",
       "imagendes": "img/descuvalores.png",
-      "img3": "img/logo.png"
+      "img3": "/src/img/logo.png"
     }
   ]
 }
